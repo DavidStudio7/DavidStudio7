@@ -1,4 +1,4 @@
-# David
+# David Batista 
 
 Técnico de soporte informático. Titulado en Administración de Sistemas Informáticos en Red (CFGS ASIX).
 
@@ -32,5 +32,8 @@ CFGS Administración de Sistemas Informáticos en Red (ASIX)
 | Idioma | Nivel |
 | --- | --- |
 | Español | Nativo |
-| Catalán | Nativo |
 | Inglés | B2 (Oxford) |
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/david-batista-cuevas-b64964395/) · [Email](mailto:davidbatistacuevas14@gmail.com)
